@@ -228,9 +228,9 @@ Example response from the API reference, abridged — real values depend on the 
 
 | Field | Type | Description |
 |---|---|---|
-| `mpn` | object |  |
+| `mpn` | null |  |
 | `url` | string |  |
-| `gtin` | object |  |
+| `gtin` | null |  |
 | `brand` | string |  |
 | `model` | string |  |
 | `price` | number |  |
@@ -251,8 +251,8 @@ Example response from the API reference, abridged — real values depend on the 
 | `shipping` | object |  |
 | `shipping.summary` | string |  |
 | `shipping.ships_to` | string |  |
-| `shipping.handling_time` | object |  |
-| `shipping.seller_location` | object |  |
+| `shipping.handling_time` | null |  |
+| `shipping.seller_location` | null |  |
 
 ## eBay Search API
 
@@ -415,24 +415,24 @@ Example response from the API reference, abridged — real values depend on the 
 |---|---|---|
 | `results[]` | object[] |  |
 | `results[].url` | string |  |
-| `results[].bids` | object |  |
+| `results[].bids` | null |  |
 | `results[].price` | number |  |
 | `results[].title` | string |  |
-| `results[].rating` | object |  |
+| `results[].rating` | null |  |
 | `results[].seller` | object |  |
 | `results[].item_id` | string |  |
-| `results[].reviews` | object |  |
+| `results[].reviews` | null |  |
 | `results[].currency` | string |  |
-| `results[].location` | object |  |
+| `results[].location` | null |  |
 | `results[].position` | integer |  |
 | `results[].shipping` | string |  |
 | `results[].subtitle` | string |  |
-| `results[].watchers` | object |  |
+| `results[].watchers` | null |  |
 | `results[].condition` | string |  |
 | `results[].image_url` | string |  |
 | `results[].old_price` | number |  |
-| `results[].price_max` | object |  |
-| `results[].time_left` | object |  |
+| `results[].price_max` | null |  |
+| `results[].time_left` | null |  |
 | `results[].items_sold` | integer |  |
 | `results[].buying_format` | string |  |
 | `results[].is_best_offer` | boolean |  |
