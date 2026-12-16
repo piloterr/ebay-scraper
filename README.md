@@ -8,15 +8,15 @@
 
 The **Piloterr eBay Scraper API** lets you extract public data from eBay as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **eBay Product API** — eBay Product API: one listing on a supported eBay site, by URL or item id (3 credits).
+- **eBay Product API** — eBay Product API: one listing on a supported eBay site, by URL or item id (300 credits).
 - **eBay Search API** — eBay Search API: search listings on supported eBay sites.
 
 Use it for price monitoring, assortment tracking, competitor analysis, product research or catalog enrichment.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [eBay Product API](#ebay-product-api) | `/v2/ebay/product` | 3 | eBay Product API |
-| [eBay Search API](#ebay-search-api) | `/v2/ebay/search` | 3 | eBay Search API |
+| [eBay Product API](#ebay-product-api) | `/v2/ebay/product` | 300 | eBay Product API |
+| [eBay Search API](#ebay-search-api) | `/v2/ebay/search` | 300 | eBay Search API |
 
 ## Table of contents
 
@@ -47,9 +47,9 @@ pip install requests        # Python
 
 ## eBay Product API
 
-eBay Product API: one listing on a supported eBay site, by URL or item id (3 credits).
+eBay Product API: one listing on a supported eBay site, by URL or item id (300 credits).
 
-`GET | POST https://api.piloterr.com/v2/ebay/product` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/ebay/product` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -256,9 +256,9 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## eBay Search API
 
-eBay Search API: search listings on supported eBay sites. Returns price, seller, and pagination (3 credits).
+eBay Search API: search listings on supported eBay sites. Returns price, seller, and pagination (300 credits).
 
-`GET | POST https://api.piloterr.com/v2/ebay/search` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/ebay/search` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -481,7 +481,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/ebay/product` **3**, `/v2/ebay/search` **3**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/ebay/product` **300**, `/v2/ebay/search` **300**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the eBay API return?
 
