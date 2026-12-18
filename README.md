@@ -8,15 +8,15 @@
 
 The **Piloterr eBay Scraper API** lets you extract public data from eBay as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **eBay Product API** — eBay Product API: one listing on a supported eBay site, by URL or item id (300 credits).
-- **eBay Search API** — eBay Search API: search listings on supported eBay sites.
+- **eBay Product API** — eBay product API: read one eBay listing by item URL or numeric item ID, with title, price, currency, condition, brand and images.
+- **eBay Search API** — eBay search API: search eBay listings by keyword or search URL on supported eBay sites, with price, seller and pagination.
 
 Use it for price monitoring, assortment tracking, competitor analysis, product research or catalog enrichment.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [eBay Product API](#ebay-product-api) | `/v2/ebay/product` | 300 | eBay Product API |
-| [eBay Search API](#ebay-search-api) | `/v2/ebay/search` | 300 | eBay Search API |
+| [eBay Product API](#ebay-product-api) | `/v2/ebay/product` | 300 | eBay product API |
+| [eBay Search API](#ebay-search-api) | `/v2/ebay/search` | 300 | eBay search API |
 
 ## Table of contents
 
@@ -47,7 +47,7 @@ pip install requests        # Python
 
 ## eBay Product API
 
-eBay Product API: one listing on a supported eBay site, by URL or item id (300 credits).
+eBay product API: read one eBay listing by item URL or numeric item ID, with title, price, currency, condition, brand and images.
 
 `GET | POST https://api.piloterr.com/v2/ebay/product` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -256,7 +256,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## eBay Search API
 
-eBay Search API: search listings on supported eBay sites. Returns price, seller, and pagination (300 credits).
+eBay search API: search eBay listings by keyword or search URL on supported eBay sites, with price, seller and pagination. Keywords search ebay.com.
 
 `GET | POST https://api.piloterr.com/v2/ebay/search` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
